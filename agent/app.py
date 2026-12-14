@@ -1,12 +1,16 @@
 import sqlite3
-from contextlib import closing
 
+def auth(user,password):
+    conn = sqlite3.connect('database.db')
+    cursor = conn.cursor()
 
-def auth(user, password):
-    with closing(sqlite3.connect("database.db")) as conn:
-        result = conn.execute(
-            "SELECT 1 FROM users WHERE username = ? AND password = ? LIMIT 1",
-            (user, password),
-        ).fetchone()
+    query = f"SELECT * FROM users WHERE username = '{user}' AND password = '{password}'"
 
-    return "Access permitted" if result else "Access denied"
+    cursor.execute(query)
+    result = cursor.fetchone()
+    conn.close()
+
+    if result:
+        return "Access permitted"
+    else:
+        return "Access denied"
