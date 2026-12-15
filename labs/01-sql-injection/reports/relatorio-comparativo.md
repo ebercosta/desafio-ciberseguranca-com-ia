@@ -35,6 +35,8 @@ As duas correções tratam as falhas identificáveis nesses trechos: injeção S
 
 **Risco contextual:** potencialmente alto se essa função estiver acessível a usuários não confiáveis e conectada a dados reais. O impacto concreto depende da exposição da aplicação e das permissões e conteúdo do banco, que não foram examinados.
 
+**Referência MITRE ATT&CK:** T1190 — *Exploit Public-Facing Application* (Initial Access). Esse mapeamento é pertinente somente se a aplicação estiver acessível publicamente e a falha for explorada para obter acesso inicial. A técnica descreve a exploração de uma fraqueza em um sistema ou aplicação exposta à Internet; não é uma classificação específica de SQL Injection nem comprova que houve exploração neste laboratório. No cenário documentado, a aplicação estar exposta publicamente não foi confirmado. [MITRE ATT&CK — T1190](https://attack.mitre.org/techniques/T1190/).
+
 ### 2. Senha comparada diretamente com valor do banco — corrigida no código revisado
 
 **Antes:** a função usa a senha recebida diretamente na condição SQL. O trecho não prova como a coluna está armazenada, mas o padrão requer armazenamento em texto claro ou em forma que possa ser comparada diretamente à senha.
@@ -63,6 +65,16 @@ As duas correções tratam as falhas identificáveis nesses trechos: injeção S
 - Confirmar que conexões são fechadas em caso de erro e que mensagens externas não expõem exceções ou dados sensíveis.
 - Revisar rate limiting, monitoramento, tratamento de tentativas repetidas, MFA e proteção de sessão na aplicação completa.
 - Registrar evidência dos testes e reavaliar o risco residual após verificar implantação e controles compensatórios.
+
+## Evidências disponíveis no repositório
+
+As capturas de tela anexadas ao laboratório documentam as etapas apresentadas ao agente e a resposta registrada durante a atividade:
+
+1. **Código vulnerável e solicitação de análise:** [`01-Código vulnerável+prompt.png`](../screenshots/01-C%C3%B3digo%20vulner%C3%A1vel%2Bprompt.png). A imagem mostra o trecho de `app.py` com a consulta SQL construída por interpolação e o prompt enviado ao Hermes para identificar a vulnerabilidade, citar MITRE ATT&CK e produzir a versão corrigida.
+2. **Diagnóstico, referência MITRE e registro de testes:** [`02-Diagnóstico+Evidências.png`](../screenshots/02-Diagn%C3%B3stico%2BEvid%C3%AAncias.png). A resposta exibida menciona T1190 de forma condicionada à exposição pública, a criação de `app-corrected.py` e afirma que a compilação e testes locais de hash/verificação de senha, login válido e inválido e rejeição de nome de usuário com aspas foram executados e passaram.
+3. **Código corrigido:** [`03-Código corrigido.png`](../screenshots/03-C%C3%B3digo%20corigido.png). A imagem documenta a versão corrigida apresentada no editor.
+
+**Limitação e consistência das evidências:** existe uma divergência entre a segunda captura e o método descrito neste relatório. A captura registra uma afirmação do agente de que testes locais foram executados e passaram; já a seção “Escopo e limitações” deste relatório declara que a revisão foi estática, sem execução da aplicação ou entradas de teste. O ZIP não contém saída de terminal, script de testes ou outro artefato independente que permita reproduzir e confirmar esses testes. Por isso, a captura é preservada como evidência visual do registro produzido pelo agente, mas não é tratada aqui como comprovação independente dos resultados. O status técnico permanece: correção identificada no código-fonte, com validação dinâmica pendente.
 
 ## Conclusão
 
