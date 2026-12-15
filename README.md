@@ -74,9 +74,9 @@ Analisar uma aplicação Python com falha de SQL Injection no processo de autent
 
 ### Capturas de tela
 
-1. [Código vulnerável e prompt](labs/01-sql-injection/screenshots/01-C%C3%B3digo%20vulner%C3%A1vel%2Bprompt.png)
-2. [Diagnóstico e evidências](labs/01-sql-injection/screenshots/02-Diagn%C3%B3stico%2BEvid%C3%AAncias.png)
-3. [Código corrigido](labs/01-sql-injection/screenshots/03-C%C3%B3digo%20corigido.png)
+1. [Código vulnerável e prompt](labs/01-sql-injection/screenshots/01-codigo-vulneravel+prompt.png)
+2. [Diagnóstico e evidências](labs/01-sql-injection/screenshots/02-diagnostico+evidencias.png)
+3. [Código corrigido](labs/01-sql-injection/screenshots/03-codigo-corrigido.png)
 
 ### Resultado
 
@@ -115,13 +115,14 @@ Investigar uma aplicação Flask com configurações inseguras, avaliar os risco
 
 ### Capturas de tela
 
-1. [Aplicação Flask em execução](labs/02-flask-misconfiguration/screenshots/01-Aplica%C3%A7%C3%A3o%20Flask%20em%20execu%C3%A7%C3%A3o.png)
-2. [Login no navegador](labs/02-flask-misconfiguration/screenshots/02-Login%20no%20navegador.png)
-3. [Prompt investigativo](labs/02-flask-misconfiguration/screenshots/04-Prompt%20investigativo.png)
-4. [Perguntas de contexto](labs/02-flask-misconfiguration/screenshots/05-Perguntas%20de%20contexto.png)
-5. [Achados identificados](labs/02-flask-misconfiguration/screenshots/06-Achados.png)
-6. [Geração de relatório e prompt de correção](labs/02-flask-misconfiguration/screenshots/07-Gera%C3%A7%C3%A3o%20de%20relat%C3%B3rio%20%2B%20prompt%20de%20corre%C3%A7%C3%A3o.png)
-7. [Correção sugerida](labs/02-flask-misconfiguration/screenshots/08-Corre%C3%A7%C3%A3o%20sugerida.png)
+1. [Aplicação Flask em execução](labs/02-flask-misconfiguration/screenshots/01-aplicacao-flask-em-execucao.png)
+2. [Login no navegador](labs/02-flask-misconfiguration/screenshots/02-02-tela-de-login.png)
+3. [Retorno do Set-Cookie com CURL](labs/02-flask-misconfiguration/screenshots/03-retorno-do-set-cookie-com-curl.png)
+4. [Prompt investigativo](labs/02-flask-misconfiguration/screenshots/04-prompt-investigativo.png)
+5. [Perguntas de contexto](labs/02-flask-misconfiguration/screenshots/05-perguntas-de-contexto.png)
+6. [Achados identificados](labs/02-flask-misconfiguration/screenshots/06-Achados.png)
+7. [Geração de relatório e prompt de correção](labs/02-flask-misconfiguration/screenshots/07-geracao-de-relatorio+prompt-de-correcao.png)
+8. [Correção sugerida](labs/02-flask-misconfiguration/screenshots/08-correcao-sugerida.png)
 
 > A captura de resposta Set-Cookie será incluída após a remoção do valor do cookie de sessão.
 
@@ -162,11 +163,11 @@ Realizar o reconhecimento de serviços em uma máquina Metasploitable 2 de labor
 ### Capturas de tela
 
 1. [Reconhecimento](labs/03-servicos-http-metasploitable/screenshots/01-reconhecimento.png)
-2. [Enumeração HTTP](labs/03-servicos-http-metasploitable/screenshots/02-enumera%C3%A7%C3%A3o.png)
-3. [Investigação do agente](labs/03-servicos-http-metasploitable/screenshots/03-Investiga%C3%A7%C3%A3o%20do%20agente.png)
-4. [Matriz de achados e riscos](labs/03-servicos-http-metasploitable/screenshots/04-Matriz%20de%20achados%20e%20riscos.png)
-5. [Plano de mitigação](labs/03-servicos-http-metasploitable/screenshots/05-Plano%20de%20mitiga%C3%A7%C3%A3o.png)
-6. [Relatório técnico](labs/03-servicos-http-metasploitable/screenshots/06-Relat%C3%B3rio%20t%C3%A9cnico.png)
+2. [Enumeração HTTP](labs/03-servicos-http-metasploitable/screenshots/02-enumeracao.png)
+3. [Investigação do agente](labs/03-servicos-http-metasploitable/screenshots/03-investigacao-do-agente.png)
+4. [Matriz de achados e riscos](labs/03-servicos-http-metasploitable/screenshots/04-matriz-de-achados-e-riscos.png)
+5. [Plano de mitigação](labs/03-servicos-http-metasploitable/screenshots/05-plano-de-mitigacao.png)
+6. [Relatório técnico](labs/03-servicos-http-metasploitable/screenshots/06-relatorio-tecnico.png)
 
 ### Resultado
 
