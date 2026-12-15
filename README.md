@@ -50,7 +50,7 @@ Os laboratórios foram desenvolvidos para aplicar a Skill em situações diferen
 
 Cada seção abaixo reúne o objetivo, os arquivos utilizados, os relatórios e as capturas de tela correspondentes.
 
-\<details> \<summary>\<strong>🔍 Laboratório 01 - SQL Injection\</strong>\</summary>
+<details> <summary><strong>🔍 Laboratório 01 - SQL Injection</strong></summary>
 
 ### Objetivo
 
@@ -83,9 +83,9 @@ A revisão identificou a vulnerabilidade na consulta original e apresentou uma i
 
 A integração com o banco, a migração do schema e a validação funcional completa permanecem como pontos a confirmar.
 
-\</details>
+</details>
 
-\<details> \<summary>\<strong>🔐 Laboratório 02 - Flask Misconfiguration\</strong>\</summary>
+<details> <summary><strong>🔐 Laboratório 02 - Flask Misconfiguration</strong></summary>
 
 ### Objetivo
 
@@ -128,10 +128,10 @@ A análise identificou configurações inseguras na aplicação original e orien
 
 O relatório comparativo registra sete testes automatizados aprovados, contemplando autenticação, autorização, cookies, escape HTML, CSRF, logout e health check.
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<strong>🌐 Laboratório 03 - Metasploitable 2 / Serviços HTTP\</strong>\</summary>
+<details>
+<summary><strong>🌐 Laboratório 03 - Metasploitable 2 / Serviços HTTP</strong></summary>
 
 ### Objetivo
 
@@ -171,7 +171,7 @@ A avaliação identificou uma superfície de serviços extensa, componentes lega
 
 Os achados foram classificados conforme as evidências disponíveis, sem afirmar exploração ou comprometimento não demonstrados. O relatório apresenta prioridades de tratamento e recomendações para manter o ambiente isolado e reduzir sua exposição.
 
-\</details>
+</details>
 
 ## 🚀 Como utilizar
 
