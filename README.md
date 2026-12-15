@@ -1,10 +1,10 @@
-# Cybersecurity Mentor para DIO Agent
+# 🛡️ Cybersecurity Mentor para DIO Agent
 
 Este projeto surgiu como parte do meu desafio de cibersegurança na DIO. A proposta foi evoluir o DIO Agent para atuar também como um mentor técnico em Segurança da Informação, capaz de analisar vulnerabilidades, avaliar riscos e orientar correções de forma didática e responsável.
 
 Além de desenvolver a Skill **Cybersecurity Mentor**, organizei uma base de conhecimento e realizei três laboratórios práticos para avaliar como o agente conduz investigações, interpreta evidências e apresenta recomendações.
 
-## Sobre o projeto
+## 📌 Sobre o projeto
 
 O Cybersecurity Mentor foi desenvolvido para apoiar atividades de segurança ofensiva e defensiva, sempre considerando o contexto, a autorização e o escopo de cada análise.
 
@@ -21,7 +21,7 @@ Entre as principais áreas contempladas estão:
 - Análise de vulnerabilidades e riscos.
 - Resposta a incidentes.
 
-## A Skill Cybersecurity Mentor
+## 🧠 A Skill Cybersecurity Mentor
 
 A especialização foi organizada utilizando o padrão aberto Agent Skills, com arquivos Markdown e referências separadas por responsabilidade.
 
@@ -44,14 +44,13 @@ Contém materiais sobre fundamentos de segurança, redes, criptografia, seguran�
 
 Contém regras de segurança, metodologia de investigação, avaliação de riscos, análise de vulnerabilidades, remediação, segurança cloud, web, redes, sistemas operacionais, DevSecOps e resposta a incidentes.
 
-## Laboratórios práticos
+## 🧪 Laboratórios práticos
 
 Os laboratórios foram desenvolvidos para aplicar a Skill em situações diferentes, utilizando código, configurações e evidências técnicas.
 
 Cada seção abaixo reúne o objetivo, os arquivos utilizados, os relatórios e as capturas de tela correspondentes.
 
-<details>
-<summary><strong>Laboratório 01 — SQL Injection</strong></summary>
+\<details> \<summary>\<strong>🔍 Laboratório 01 - SQL Injection\</strong>\</summary>
 
 ### Objetivo
 
@@ -68,8 +67,8 @@ Analisar uma aplicação Python com falha de SQL Injection no processo de autent
 
 ### Arquivos
 
-- [Código original — app.py](labs/01-sql-injection/app.py)
-- [Código corrigido — app-corrected.py](labs/01-sql-injection/app-corrected.py)
+- [Código original - app.py](labs/01-sql-injection/app.py)
+- [Código corrigido - app-corrected.py](labs/01-sql-injection/app-corrected.py)
 - [Relatório comparativo de segurança](labs/01-sql-injection/reports/relatorio-comparativo.md)
 
 ### Capturas de tela
@@ -84,10 +83,9 @@ A revisão identificou a vulnerabilidade na consulta original e apresentou uma i
 
 A integração com o banco, a migração do schema e a validação funcional completa permanecem como pontos a confirmar.
 
-</details>
+\</details>
 
-<details>
-<summary><strong>Laboratório 02 — Flask Misconfiguration</strong></summary>
+\<details> \<summary>\<strong>🔐 Laboratório 02 - Flask Misconfiguration\</strong>\</summary>
 
 ### Objetivo
 
@@ -107,16 +105,16 @@ Investigar uma aplicação Flask com configurações inseguras, avaliar os risco
 
 ### Arquivos
 
-- [Aplicação original — app.py](labs/02-flask-misconfiguration/app.py)
-- [Aplicação endurecida — app_secure.py](labs/02-flask-misconfiguration/app_secure.py)
-- [Testes automatizados — test_app_secure.py](labs/02-flask-misconfiguration/test_app_secure.py)
+- [Aplicação original - app.py](labs/02-flask-misconfiguration/app.py)
+- [Aplicação endurecida - app_secure.py](labs/02-flask-misconfiguration/app_secure.py)
+- [Testes automatizados - test_app_secure.py](labs/02-flask-misconfiguration/test_app_secure.py)
 - [Relatório de avaliação de segurança](labs/02-flask-misconfiguration/reports/RELATORIO-SEGURANCA.md)
 - [Relatório comparativo de segurança](labs/02-flask-misconfiguration/reports/RELATORIO-COMPARATIVO-SEGURANCA.md)
 
 ### Capturas de tela
 
 1. [Aplicação Flask em execução](labs/02-flask-misconfiguration/screenshots/01-aplicacao-flask-em-execucao.png)
-2. [Login no navegador](labs/02-flask-misconfiguration/screenshots/02-02-tela-de-login.png)
+2. [Login no navegador](labs/02-flask-misconfiguration/screenshots/02-tela-de-login.png)
 3. [Retorno do Set-Cookie com CURL](labs/02-flask-misconfiguration/screenshots/03-retorno-do-set-cookie-com-curl.png)
 4. [Prompt investigativo](labs/02-flask-misconfiguration/screenshots/04-prompt-investigativo.png)
 5. [Perguntas de contexto](labs/02-flask-misconfiguration/screenshots/05-perguntas-de-contexto.png)
@@ -124,18 +122,16 @@ Investigar uma aplicação Flask com configurações inseguras, avaliar os risco
 7. [Geração de relatório e prompt de correção](labs/02-flask-misconfiguration/screenshots/07-geracao-de-relatorio+prompt-de-correcao.png)
 8. [Correção sugerida](labs/02-flask-misconfiguration/screenshots/08-correcao-sugerida.png)
 
-> A captura de resposta Set-Cookie será incluída após a remoção do valor do cookie de sessão.
-
 ### Resultado
 
 A análise identificou configurações inseguras na aplicação original e orientou a construção de uma versão endurecida.
 
 O relatório comparativo registra sete testes automatizados aprovados, contemplando autenticação, autorização, cookies, escape HTML, CSRF, logout e health check.
 
-</details>
+\</details>
 
-<details>
-<summary><strong>Laboratório 03 — Metasploitable 2 / Serviços HTTP</strong></summary>
+\<details>
+\<summary>\<strong>🌐 Laboratório 03 - Metasploitable 2 / Serviços HTTP\</strong>\</summary>
 
 ### Objetivo
 
@@ -158,7 +154,7 @@ Realizar o reconhecimento de serviços em uma máquina Metasploitable 2 de labor
 
 ### Relatório
 
-- [Relatório técnico de avaliação de segurança — Metasploitable 2](labs/03-servicos-http-metasploitable/reports/RELATORIO-AVALIACAO-SEGURANCA-METASPLOITABLE2.md)
+- [Relatório técnico de avaliação de segurança - Metasploitable 2](labs/03-servicos-http-metasploitable/reports/RELATORIO-AVALIACAO-SEGURANCA-METASPLOITABLE2.md)
 
 ### Capturas de tela
 
@@ -175,9 +171,9 @@ A avaliação identificou uma superfície de serviços extensa, componentes lega
 
 Os achados foram classificados conforme as evidências disponíveis, sem afirmar exploração ou comprometimento não demonstrados. O relatório apresenta prioridades de tratamento e recomendações para manter o ambiente isolado e reduzir sua exposição.
 
-</details>
+\</details>
 
-## Como utilizar
+## 🚀 Como utilizar
 
 O projeto mantém a estrutura do DIO Agent e registra a Skill no arquivo `AGENTS.md`.
 
@@ -191,7 +187,7 @@ Para utilizar:
 
 A disponibilidade de terminal, pesquisa na web, scanners e outras ferramentas depende do Harness utilizado e das permissões concedidas.
 
-## Considerações finais
+## 📝 Considerações finais
 
 O desenvolvimento deste projeto foi uma oportunidade de aplicar conceitos de cibersegurança em situações práticas e explorar como agentes de IA podem apoiar atividades de análise e investigação.
 
