@@ -109,7 +109,7 @@ Investigar uma aplicação Flask com configurações inseguras, avaliar os risco
 
 - [Aplicação original — app.py](labs/02-flask-misconfiguration/app.py)
 - [Aplicação endurecida — app_secure.py](labs/02-flask-misconfiguration/app_secure.py)
-- [Testes automatizados — app_test_secure.py](labs/02-flask-misconfiguration/app_test_secure.py)
+- [Testes automatizados — app_test_secure.py](labs/02-flask-misconfiguration/test_app_secure.py)
 - [Relatório de avaliação de segurança](labs/02-flask-misconfiguration/reports/RELATORIO-SEGURANCA.md)
 - [Relatório comparativo de segurança](labs/02-flask-misconfiguration/reports/RELATORIO-COMPARATIVO-SEGURANCA.md)
 
